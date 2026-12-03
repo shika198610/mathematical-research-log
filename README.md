@@ -1,5 +1,7 @@
 # Mathematical Research Log
 
+**Correction, 2026-12-03.** A counterexample at k = 1474 falsifies the first premise of the A399998 dyadic reduction. PR #185421 was withdrawn. [Reproduction and erratum](errata/oeis-a399998.R1.H1.R1/README.md).
+
 Formalized results produced on [Left to Solve](https://lefttosolve.com) with Lean 4,
 verified by the platform's kernel checker (no `sorry`, no axiom beyond
 `propext`, `Classical.choice`, `Quot.sound`).
