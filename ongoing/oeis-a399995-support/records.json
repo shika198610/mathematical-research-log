@@ -1,0 +1,108 @@
+{
+  "limit": 450000,
+  "checked": 3424,
+  "parity": [
+    1765,
+    1659
+  ],
+  "first": [
+    {
+      "r": 75,
+      "value": 55,
+      "cost": 41,
+      "singles": 16,
+      "tail": 1,
+      "positive": 41,
+      "margins": [
+        53,
+        27
+      ]
+    },
+    {
+      "r": 79,
+      "value": 61,
+      "cost": 44,
+      "singles": 17,
+      "tail": 1,
+      "positive": 43,
+      "margins": [
+        52,
+        29
+      ]
+    },
+    {
+      "r": 81,
+      "value": 63,
+      "cost": 45,
+      "singles": 17,
+      "tail": 1,
+      "positive": 44,
+      "margins": [
+        55,
+        23
+      ]
+    },
+    {
+      "r": 89,
+      "value": 64,
+      "cost": 47,
+      "singles": 21,
+      "tail": 1,
+      "positive": 50,
+      "margins": [
+        81,
+        55
+      ]
+    },
+    {
+      "r": 91,
+      "value": 66,
+      "cost": 48,
+      "singles": 21,
+      "tail": 1,
+      "positive": 51,
+      "margins": [
+        84,
+        49
+      ]
+    }
+  ],
+  "minima": [
+    {
+      "r": 79,
+      "value": 61,
+      "cost": 44,
+      "singles": 17,
+      "tail": 1,
+      "positive": 43,
+      "margins": [
+        52,
+        29
+      ]
+    },
+    {
+      "r": 105,
+      "value": 83,
+      "cost": 58,
+      "singles": 21,
+      "tail": 1,
+      "positive": 57,
+      "margins": [
+        84,
+        7
+      ]
+    }
+  ],
+  "last": {
+    "r": 449902,
+    "value": 319750,
+    "cost": 310965,
+    "singles": 109314,
+    "tail": 23854,
+    "positive": 240668,
+    "margins": [
+      72720,
+      180718
+    ]
+  }
+}
