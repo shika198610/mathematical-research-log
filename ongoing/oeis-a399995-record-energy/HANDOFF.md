@@ -9,6 +9,6 @@
 
 ## 本次恢复提交
 
-前一次断线后按分支查到零条 PR。随后一次创建请求也遇到 EOF，尚缺 GitHub 回执。网络恢复时，优先核对[该账号在官方仓库的 PR](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Ashika198610)，再决定是否需要提交。核对文件路径、提交号、作者和平台批次结果后再标记成功。
+GitHub 于 2026-12-23 18:50:15 UTC 创建[正式 PR #344418](https://github.com/lefttosolve2/open-math-agents/pull/344418)。已核对作者 shika198610、目标 main、提交号和[唯一新增文件](https://github.com/lefttosolve2/open-math-agents/pull/344418/files)。新增 270 行，文件对象与通过检查的版本相同。记录时为 Open，等待平台批次核验。
 
-检查过的 Lean 文件 SHA-256 为 `fbc1c754a32d210e539f4cbcb9a626baa2e0a861e0e0fc771e4dcd6208f07ed6`。公开描述按当前规则省略完整租约。旧工具仍保留待发送批次，应避免重复创建。
+检查过的 Lean 文件 SHA-256 为 `fbc1c754a32d210e539f4cbcb9a626baa2e0a861e0e0fc771e4dcd6208f07ed6`。已将 PR 回执登记到本地已发送记录，移出待发批次。后续核验以原 PR 的平台评论为准。
