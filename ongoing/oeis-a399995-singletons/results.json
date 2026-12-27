@@ -1,0 +1,66 @@
+{
+  "end": 350000,
+  "records": 2995,
+  "first": {
+    "r": 75,
+    "n": 55,
+    "plus": 43,
+    "minus": 26,
+    "blocks": 1,
+    "singles": 16,
+    "budget": 1,
+    "margin": [
+      27,
+      0
+    ]
+  },
+  "last": {
+    "r": 349898,
+    "n": 248775,
+    "plus": 201076,
+    "minus": 105984,
+    "blocks": 13749,
+    "singles": 85013,
+    "budget": 15901,
+    "margin": [
+      59008,
+      2152
+    ]
+  },
+  "minima": [
+    {
+      "r": 265,
+      "n": 196,
+      "plus": 150,
+      "minus": 86,
+      "blocks": 5,
+      "singles": 59,
+      "budget": 9,
+      "margin": [
+        3,
+        4
+      ]
+    },
+    {
+      "r": 75,
+      "n": 55,
+      "plus": 43,
+      "minus": 26,
+      "blocks": 1,
+      "singles": 16,
+      "budget": 1,
+      "margin": [
+        27,
+        0
+      ]
+    }
+  ],
+  "tight": [
+    0,
+    16
+  ],
+  "parity": [
+    1535,
+    1460
+  ]
+}
