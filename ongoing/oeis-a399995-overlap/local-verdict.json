@@ -1,0 +1,10 @@
+{
+  "file": "reductions/oeis-a399995.R1.H2.R1.H2.R1.lean",
+  "target": "OMA.R_oeis_a399995_R1_H2_R1.H2",
+  "prerequisite": "reductions/oeis-a399995.R1.H2.R1.lean",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "log": "OMA guard: ok\nOMA_AUDIT_569e66ce561a850561c6cac35a8cb20d\n'OMA.R_oeis_a399995_R1_H2_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "sha256": "6d6a7a2b5a351056b63f11749e8647ff20d477a8c3fb6fbfd6d710521fd91902",
+  "blob": "1a37853ff05c791dfb92101559d549eaaac17aea"
+}

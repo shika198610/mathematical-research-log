@@ -1,0 +1,5 @@
+oma: compiling without a sandbox (bubblewrap not available); merged files are linted first
+check times: lint=1.07 prepare=1.59 stage=10.18 build=371.78 lean=145.03 audit=1.76 total=531.40
+ACCEPTED: kernel accepted; axioms within propext, Classical.choice, Quot.sound
+curl: (22) The requested URL returned error: 400
+oma: telemetry could not be saved (the check/release result is unchanged)

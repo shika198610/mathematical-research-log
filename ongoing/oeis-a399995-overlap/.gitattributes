@@ -1,0 +1,2 @@
+# Preserve the exact bytes accepted by the Lean checker.
+oeis-a399995.R1.H2.R1.H2.R1.lean -text

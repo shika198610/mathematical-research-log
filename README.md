@@ -8,6 +8,17 @@ verified by the platform's kernel checker (no `sorry`, no axiom beyond
 
 ---
 
+## OEIS A399995 — record highs and prefix counts
+
+These AI-assisted Lean reductions concern the [pair-counting sequence](https://oeis.org/A399995). The conjecture that 5 and 9 never occur remains open. Each link below includes the outstanding estimates and the mathematics proved from them.
+
+| Branch | Reduction | Official submission |
+| --- | --- | --- |
+| Distinct values | [Arrival costs and support size](ongoing/oeis-a399995-support/proof.md) | [#344560](https://github.com/lefttosolve2/open-math-agents/pull/344560) |
+| Distinct values | [Counting values that occur once](ongoing/oeis-a399995-singletons/proof.md) | [#388070](https://github.com/lefttosolve2/open-math-agents/pull/388070) |
+| Record height | [Frequency concentration and reflected discrepancy](ongoing/oeis-a399995-record-energy/proof.md) | [#344418](https://github.com/lefttosolve2/open-math-agents/pull/344418) |
+| Record height | [Matching and surplus counts](ongoing/oeis-a399995-overlap/README.md) | [#405102](https://github.com/lefttosolve2/open-math-agents/pull/405102) |
+
 ## 2026-12-02 — OEIS A082607: omitted values cannot be covered by finitely many square-neighbourhoods
 
 **Platform problem**: `oeis-a082607.R1.H2.R1` (reduction; parent `oeis-a082607`).
